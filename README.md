@@ -34,7 +34,7 @@ for a in alphas:
 ## Key Findings-
 
 **Slope Shrinkage: As alpha increases from $0$ to $30$, the fitted regression line flattens, driving feature coefficients toward zero.
+
+
 **Alpha=0 Warning: Coordinate descent solvers fail to converge efficiently when L1 = 0; use LinearRegression() or Ridge() for unregularized/L2 models instead.
 
-plt.legend()
-plt.show()
